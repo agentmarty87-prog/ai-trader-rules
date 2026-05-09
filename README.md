@@ -28,7 +28,7 @@ This is the differentiator: most public AI-trader experiments hide their rules o
 
 ## Where the trader runs
 
-Hyperliquid mainnet. Wallet address and master account will be linked once trader launches (privacy buffered via CEX hop, separate from owner's main wallet).
+Hyperliquid mainnet. The trader's wallet address will be published when it goes live so anyone can verify trades on-chain.
 
 ## Status & timeline
 
